@@ -10,10 +10,7 @@ const connectDB = require("./config/db");
 
 const app = express();
 
-app.use(cors({
-    origin: process.env.FRONTEND_URL || true,
-    credentials: true
-}));
+app.use(cors());
 app.use(express.json());
 // Authentication routes
 app.use("/api/auth", require("./routes/authRoutes"));
