@@ -16,7 +16,6 @@ import Register from "./pages/Register";
 import Cart from "./pages/Cart";
 import ProductDetails from "./pages/ProductDetails";
 import MyOrders from "./pages/MyOrders";
-import MyFavorites from "./pages/MyFavorites";
 // Admin pages
 import AdminDashboard from "./pages/AdminDashboard";
 import Products from "./pages/Products";
@@ -52,14 +51,6 @@ function App() {
         </ProtectedRoute>
     }
 />
-                    <Route
-                        path="/my-favorites"
-                        element={
-                            <ProtectedRoute>
-                                <MyFavorites />
-                            </ProtectedRoute>
-                        }
-                    />
                     <Route path="/product/:id" element={<ProductDetails />} />
                     <Route
                         path="/cart"

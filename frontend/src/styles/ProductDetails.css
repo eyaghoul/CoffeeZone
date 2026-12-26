@@ -60,22 +60,6 @@
 
 .details-cart-btn:hover { background: #c28b50; }
 
-.fav-btn {
-    padding: 13px 20px;
-    border-radius: 6px;
-    border: 2px solid #e05555;
-    background: white;
-    color: #e05555;
-    cursor: pointer;
-    transition: background 0.2s, color 0.2s;
-}
-
-.fav-btn.favorited,
-.fav-btn:hover {
-    background: #e05555;
-    color: white;
-}
-
 .details-message {
     text-align: center;
     margin: 50px;

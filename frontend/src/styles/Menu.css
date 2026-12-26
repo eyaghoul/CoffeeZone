@@ -152,25 +152,6 @@
     background: #c28b50;
 }
 
-.menu-fav-btn {
-    width: fit-content;
-    padding: 7px 14px;
-    margin-top: 6px;
-    border: 1.5px solid #e05555;
-    border-radius: 6px;
-    background: white;
-    color: #e05555;
-    cursor: pointer;
-    font-size: 0.9rem;
-    transition: background 0.2s, color 0.2s;
-}
-
-.menu-fav-btn.favorited,
-.menu-fav-btn:hover {
-    background: #e05555;
-    color: white;
-}
-
 .menu-message {
     text-align: center;
     color: #777;

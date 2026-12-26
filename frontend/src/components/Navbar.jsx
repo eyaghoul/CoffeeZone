@@ -25,7 +25,6 @@ function Navbar() {
                     <>
                         <NavLink to="/cart">Cart</NavLink>
                         <NavLink to="/my-orders">My Orders</NavLink>
-                        <NavLink to="/my-favorites">Favorites</NavLink>
                         <span className="welcome-user">Hi, {user.name}</span>
                         <button className="logout-btn" onClick={handleLogout}>Logout</button>
                     </>

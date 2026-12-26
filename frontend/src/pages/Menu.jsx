@@ -1,32 +1,28 @@
-
 import { useEffect, useState } from "react";
 import api from "../services/api";
 import { useCart } from "../context/CartContext";
 import "../styles/Menu.css";
 import { useNavigate } from "react-router-dom";
-import { useSelector } from "react-redux";
+
 function Menu() {
     const [products, setProducts] = useState([]);
     const [categories, setCategories] = useState([]);
     const [selectedCategory, setSelectedCategory] = useState("all");
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState("");
-    const [favorites, setFavorites] = useState([]);
 
     const { addToCart } = useCart();
     const navigate = useNavigate();
-    const { user } = useSelector((state) => state.auth);
 
     useEffect(() => {
         const fetchData = async () => {
             try {
-                const [productsResponse, categoriesResponse] = await Promise.all([
+                const [productsRes, categoriesRes] = await Promise.all([
                     api.get("/products"),
                     api.get("/categories")
                 ]);
-
-                setProducts(productsResponse.data.products || productsResponse.data);
-                setCategories(categoriesResponse.data.categories || categoriesResponse.data);
+                setProducts(productsRes.data.products || productsRes.data);
+                setCategories(categoriesRes.data.categories || categoriesRes.data);
             } catch (err) {
                 setError("Failed to fetch menu. Please try again later.");
                 console.error(err);
@@ -35,44 +31,13 @@ function Menu() {
             }
         };
 
-        const fetchFavorites = async () => {
-            if (!user) {
-                setFavorites([]);
-                return;
-            }
-
-            try {
-                const response = await api.get("/favorites");
-                setFavorites(response.data.map((p) => p._id));
-            } catch (err) {
-                console.error(err);
-            }
-        };
         fetchData();
-        fetchFavorites();
-    }, [user]);
-
-    const handleToggleFavorite = async (productId) => {
-        if (!user) return navigate("/login");
-        try {
-            await api.post(`/favorites/${productId}`);
-
-            setFavorites((prev) =>
-                prev.includes(productId)
-                    ? prev.filter((id) => id !== productId)
-                    : [...prev, productId]
-            );
-        } catch (err) {
-            alert(err.response?.data?.message || "Failed to update favorites.");
-        }
-    };
+    }, []);
 
     const filteredProducts =
         selectedCategory === "all"
             ? products
-            : products.filter(
-                (product) => product.category?._id === selectedCategory
-            );
+            : products.filter((p) => p.category?._id === selectedCategory);
 
     if (loading) return <div className="loading">Loading...</div>;
     if (error) return <p className="menu-message">{error}</p>;
@@ -113,34 +78,21 @@ function Menu() {
                                 src={product.image || "/placeholder.png"}
                                 alt={product.name}
                             />
-
                             <div className="product-info">
                                 <h3>{product.name}</h3>
                                 <p>{product.description}</p>
-
-                                <span className="product-price">
-                                    {product.price} TND
-                                </span>
-
+                                <span className="product-price">{product.price} TND</span>
                                 <button
                                     className="details-btn"
                                     onClick={() => navigate(`/product/${product._id}`)}
                                 >
                                     View Details
                                 </button>
-
                                 <button
                                     className="add-cart-btn"
                                     onClick={() => addToCart(product)}
                                 >
                                     Add to Order
-                                </button>
-
-                                <button
-                                    className={`menu-fav-btn ${favorites.includes(product._id) ? "favorited" : ""}`}
-                                    onClick={() => handleToggleFavorite(product._id)}
-                                >
-                                    {favorites.includes(product._id) ? "♥" : "♡"}
                                 </button>
                             </div>
                         </div>

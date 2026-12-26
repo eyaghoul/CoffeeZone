@@ -22,8 +22,7 @@ const userSchema = new mongoose.Schema({
     tokenVersion: {
         type: Number,
         default: 0
-    },
-    favorites: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Product' }]
+    }
 }, { timestamps: true });
 
 module.exports = mongoose.model('User', userSchema);
