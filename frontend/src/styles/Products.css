@@ -1,0 +1,120 @@
+.admin-dashboard,
+.create-product {
+    padding: 40px 8%;
+}
+
+.products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.products-header p {
+    color: #777;
+}
+
+.products-header button {
+    background-color: #38251b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.admin-section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.admin-section h2 {
+    margin-bottom: 20px;
+}
+
+.admin-products {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.admin-product {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.admin-product-image {
+    width: 100px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product-actions {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.edit-btn, .delete-btn, .cancel-btn {
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.edit-btn   { background-color: #c28b50; }
+.delete-btn { background-color: #a83232; }
+.cancel-btn { background-color: #777; }
+
+.product-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.product-form input,
+.product-form textarea,
+.product-form select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.product-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.product-form button {
+    background-color: #38251b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.image-preview {
+    width: 150px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.error-message   { color: #c0392b; margin-bottom: 15px; }
+.success-message { color: #287a42; margin-bottom: 15px; }

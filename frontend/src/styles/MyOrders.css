@@ -1,0 +1,76 @@
+
+.my-orders-page {
+    padding: 40px 8%;
+}
+
+.my-orders-page h1 {
+    color: #38251b;
+    margin-bottom: 30px;
+}
+
+.my-orders-list {
+    display: grid;
+    gap: 20px;
+}
+
+.my-order-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.order-status {
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    background: #eee1d2;
+    color: #38251b;
+}
+
+.order-status.pending {
+    background: #fff0c2;
+}
+
+.order-status.preparing {
+    background: #dceaff;
+}
+
+.order-status.ready {
+    background: #d8f3dc;
+}
+
+.order-status.completed {
+    background: #e5e5e5;
+}
+
+.order-status.cancelled {
+    background: #f8d7da;
+}
+
+.order-products {
+    margin: 15px 0;
+    line-height: 1.8;
+    color: #777;
+}
+
+.my-order-card > p {
+    margin: 8px 0;
+    color: #777;
+}
+
+.my-order-card strong {
+    color: #a66b35;
+}
+
+.orders-message {
+    text-align: center;
+    margin: 50px;
+}

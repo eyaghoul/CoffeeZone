@@ -1,0 +1,93 @@
+.categories-page,
+.create-category {
+    padding: 40px 8%;
+}
+
+.categories-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.categories-header p {
+    color: #777;
+    margin-top: 8px;
+}
+
+.categories-header button {
+    background: #38251b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.categories-list {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.categories-list h2 {
+    margin-bottom: 20px;
+}
+
+.category-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.category-item p {
+    color: #777;
+    margin-top: 8px;
+}
+
+.category-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.category-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.category-form input,
+.category-form textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.category-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.category-form button {
+    background: #38251b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.error-message {
+    color: #c0392b;
+    margin-bottom: 15px;
+}

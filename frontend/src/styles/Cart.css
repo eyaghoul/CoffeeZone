@@ -1,0 +1,103 @@
+.cart-page {
+    padding: 50px 8%;
+}
+
+.cart-page h1 {
+    margin-bottom: 30px;
+}
+
+.empty-cart {
+    color: #777;
+    font-size: 18px;
+}
+
+.cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.quantity-controls button {
+    padding: 5px 12px;
+    cursor: pointer;
+}
+
+.remove-btn {
+    border: none;
+    background: #a83232;
+    color: white;
+    padding: 9px 13px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-total {
+    text-align: right;
+    margin-top: 30px;
+    color: #75513b;
+}
+.place-order-btn {
+    display: block;
+    margin: 25px 0 0 auto;
+    padding: 14px 25px;
+    background-color: #38251b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.place-order-btn:hover {
+    background-color: #75513b;
+}
+
+.place-order-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.cart-message {
+    margin-bottom: 20px;
+    color: #287a42;
+}
+
+.order-form {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+}
+
+.order-form label {
+    font-weight: bold;
+    color: #38251b;
+}
+
+.order-form input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.order-error   { color: #c0392b; font-size: 0.9rem; }
+.order-success { color: #287a42; font-size: 0.9rem; }

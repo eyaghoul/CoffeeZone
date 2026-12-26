@@ -1,0 +1,94 @@
+.users-page,
+.user-form-page {
+    padding: 20px;
+}
+
+.users-page h1,
+.user-form-page h1 {
+    color: #38251b;
+    margin-bottom: 10px;
+}
+
+.users-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.user-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-info h3 { margin-bottom: 8px; }
+.user-info p  { color: #777; margin: 6px 0; }
+
+.user-role {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background: #eee1d2;
+    font-size: 13px;
+}
+
+.user-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.user-actions button {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.edit-btn   { background: #c28b50; color: white; }
+.delete-btn { background: #a83232; color: white; }
+
+.delete-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.user-form {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 500px;
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.user-form input,
+.user-form select {
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.user-form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.user-form-actions button[type="submit"] {
+    background: #38251b;
+    color: white;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cancel-btn   { background: #ddd; color: #38251b; }
+.error-message { color: #a83232; }
