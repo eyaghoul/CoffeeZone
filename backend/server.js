@@ -11,10 +11,7 @@ const connectDB = require("./config/db");
 const app = express();
 
 app.use(cors({
-    origin: [
-        "http://localhost:5173",
-        process.env.FRONTEND_URL
-    ].filter(Boolean),
+    origin: process.env.FRONTEND_URL || true,
     credentials: true
 }));
 app.use(express.json());
@@ -36,7 +33,7 @@ const startServer = async () => {
         await connectDB();
 
         app.listen(PORT, () => {
-            console.log(`CoffeeZone server running on http://localhost:${PORT}`);
+            console.log(`CoffeeZone server running on port ${PORT}`);
         });
     } catch (err) {
         console.error("Critical server startup error:", err.message);
