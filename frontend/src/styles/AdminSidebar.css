@@ -30,6 +30,18 @@
 .admin-sidebar a.active {
     background: #c28b50;
 }
+.admin-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 5px;
+}
+
+.admin-logo img {
+    width: 210px;
+    height: 110px;
+    object-fit: contain;
+}
 
 .admin-sidebar button {
     margin-top: 40px;
@@ -60,16 +72,4 @@
     .admin-sidebar button {
         margin-top: 20px;
     }
-}
-.admin-logo {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px 10px;
-}
-
-.admin-logo img {
-    width: 150px;
-    height: 70px;
-    object-fit: contain;
 }
