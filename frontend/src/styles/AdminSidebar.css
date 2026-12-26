@@ -67,7 +67,3 @@
     object-fit: contain;
     filter: brightness(1.1); /* adjust if needed */
 }
-.admin-logo img,
-.admin-logo:hover img {
-    filter: brightness(1.1);
-}
