@@ -61,9 +61,17 @@
         margin-top: 20px;
     }
 }
+.admin-logo a,
+.admin-logo a:hover,
+.admin-logo a.active {
+    background: transparent !important;
+    padding: 0;
+}
+
 .admin-logo img {
     width: 210px;
     height: 110px;
     object-fit: contain;
-    filter: brightness(1.1); /* adjust if needed */
+    filter: brightness(1.1);
+    transition: none;
 }
