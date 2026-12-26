@@ -81,3 +81,9 @@
     background: #d8a236;
     border-color: #f2c994;
 }
+.logo img {
+    width: 150px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}

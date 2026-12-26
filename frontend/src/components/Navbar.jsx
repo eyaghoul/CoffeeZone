@@ -1,8 +1,8 @@
-import { NavLink, useNavigate } from "react-router-dom";
+import { Link, NavLink, useNavigate } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 import { logout } from "../redux/AuthSlice";
 import "../styles/Navbar.css";
-
+import logo from "../assets/logo.png";
 function Navbar() {
     const dispatch = useDispatch();
     const navigate = useNavigate();
@@ -15,7 +15,9 @@ function Navbar() {
 
     return (
         <nav className="navbar">
-            <NavLink to="/" className="logo">CoffeeZone</NavLink>
+            <Link to="/" className="logo">
+                <img src={logo} alt="CoffeeZone Logo" />
+            </Link>
 
             <div className="nav-links">
                 <NavLink to="/">Home</NavLink>
